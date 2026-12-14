@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://shoporamarketstore.store/</loc></url><url><loc>https://shoporamarketstore.store/technology/</loc></url><url><loc>https://shoporamarketstore.store/apps/</loc></url><url><loc>https://shoporamarketstore.store/online-earning/</loc></url><url><loc>https://shoporamarketstore.store/guides/</loc></url>
-<url><loc>https://shoporamarketstore.store/technology/windows-11-24h2-update.html</loc></url><url><loc>https://shoporamarketstore.store/apps/whatsapp-new-features-2026.html</loc></url><url><loc>https://shoporamarketstore.store/online-earning/legit-online-earning-methods-2026.html</loc></url><url><loc>https://shoporamarketstore.store/guides/stay-safe-online-2026.html</loc></url>
-<url><loc>https://shoporamarketstore.store/about.html</loc></url><url><loc>https://shoporamarketstore.store/contact.html</loc></url><url><loc>https://shoporamarketstore.store/privacy.html</loc></url><url><loc>https://shoporamarketstore.store/terms.html</loc></url><url><loc>https://shoporamarketstore.store/disclaimer.html</loc></url></urlset>
+<url><loc>https://shoporamarketstore.store/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://shoporamarketstore.store/technology/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://shoporamarketstore.store/apps/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://shoporamarketstore.store/online-earning/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://shoporamarketstore.store/guides/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://shoporamarketstore.store/technology/windows-11-24h2-update.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/technology/keep-windows-running-smoothly.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/apps/whatsapp-new-features-2026.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/apps/whatsapp-privacy-settings.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/online-earning/legit-online-earning-methods-2026.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/online-earning/freelancing-first-portfolio.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/guides/stay-safe-online-2026.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/guides/spot-phishing-messages.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/privacy.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/terms.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://shoporamarketstore.store/disclaimer.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
