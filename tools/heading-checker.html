@@ -34,4 +34,4 @@ copy.hidden=false;
 clear.addEventListener('click',()=>{input.value='';out.replaceChildren();add(out,'h3','Your analysis will appear here');add(out,'p','Paste HTML and select Analyze Headings.');copy.hidden=true;report='';input.focus();});
 copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(report);copy.textContent='Copied!';}catch(e){const t=document.createElement('textarea');t.value=report;out.appendChild(t);t.select();document.execCommand('copy');t.remove();copy.textContent='Copied!';}setTimeout(()=>copy.textContent='Copy analysis',1500);});
 })();
-</script></body></html>
+</script><script src="/assets/shopora-motion.js" defer></script></body></html>
