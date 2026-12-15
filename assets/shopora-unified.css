@@ -253,3 +253,13 @@ html.sl-motion-enabled .sl-reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(max-width:760px){.latest-section .latest-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.latest-section .latest-thumb{height:135px}.latest-section .latest-item h3{font-size:14px}.latest-section .latest-item p{font-size:12px}}
 @media(max-width:480px){.latest-section .latest-list{grid-template-columns:1fr}.latest-section .latest-thumb{height:185px}}
 @media(prefers-reduced-motion:reduce){.latest-section .latest-item{animation:none;transition:none}.latest-section .latest-thumb img{transition:none}}
+
+/* Featured insights carousel: rotates three newest-first cards while Latest stays fixed */
+.featured-section .feature-grid{transition:opacity .22s ease,transform .22s ease}
+.featured-section .feature-grid.feature-switching{opacity:.25;transform:translateY(5px)}
+.featured-section .feature-card{min-width:0}
+.featured-section .feature-card .feature-photo img{width:100%;height:100%;object-fit:cover}
+.featured-section .feature-card-body{position:relative;padding-right:58px}
+.featured-section .feature-card h3{min-height:2.7em}
+.latest-section .latest-item[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.featured-section .feature-grid{transition:none!important}}
