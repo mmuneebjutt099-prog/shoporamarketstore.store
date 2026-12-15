@@ -263,3 +263,27 @@ html.sl-motion-enabled .sl-reveal.is-visible{opacity:1;transform:translateY(0)}
 .featured-section .feature-card h3{min-height:2.7em}
 .latest-section .latest-item[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){.featured-section .feature-grid{transition:none!important}}
+
+/* Consistent Shopora Labs header across home, categories, articles and tools */
+.main-header{min-height:96px!important;height:auto!important;background:linear-gradient(105deg,#0a1124 0%,#0b1730 58%,#101a32 100%)!important;border-bottom:1px solid rgba(212,175,55,.34)!important}
+.main-header .header-inner{min-height:96px!important;height:auto!important;gap:clamp(12px,2vw,30px)!important}
+.main-header .brand{flex:0 0 auto!important;min-width:0!important;gap:12px!important}
+.main-header .brand-symbol{width:58px!important;height:58px!important}
+.main-header .brand-words strong{font-size:clamp(20px,1.8vw,29px)!important;letter-spacing:.015em!important;white-space:nowrap}
+.main-header .brand-words small{font-size:11px!important;letter-spacing:.09em!important;margin-top:5px!important}
+.main-header .main-nav{gap:clamp(7px,.95vw,17px)!important;font-size:clamp(12px,.9vw,15px)!important;white-space:nowrap}
+.main-header .main-nav>a,.main-header .nav-drop>a{padding:10px 7px!important}
+.main-header .nav-cta{padding:11px 13px!important;border:1px solid rgba(255,255,255,.18)!important;background:rgba(255,255,255,.035)!important;box-shadow:none!important;border-radius:9px!important}
+.main-header .nav-cta:hover{background:#1d4ed8!important}
+@media(max-width:1100px){.main-header .brand-words strong{font-size:21px!important}.main-header .brand-symbol{width:48px!important;height:48px!important}.main-header .main-nav{gap:5px!important;font-size:12px!important}}
+@media(max-width:900px){.main-header{min-height:76px!important}.main-header .header-inner{min-height:76px!important;flex-wrap:wrap!important}.main-header .brand-symbol{width:48px!important;height:48px!important}.main-header .brand-words strong{font-size:21px!important}.main-header .main-nav{top:100%!important}.main-header .mobile-menu{margin-left:auto!important}}
+/* Tools section legacy header adopts the same visual language and responsive drawer */
+.topbar{min-height:96px!important;height:auto!important;padding:0!important;background:linear-gradient(105deg,#0a1124,#101a32)!important;border-bottom:1px solid rgba(212,175,55,.34)!important}
+.topbar .nav{min-height:96px!important;gap:18px!important}
+.topbar .brand{gap:12px!important;min-width:0!important;color:#fff!important;font-size:25px!important;font-weight:800!important}
+.topbar .brand img{width:58px!important;height:58px!important;object-fit:contain}
+.topbar .navlinks{gap:clamp(8px,1.1vw,18px)!important;font-size:14px!important}
+.topbar .navlinks a{color:#dbe5f4!important;padding:10px 8px!important}
+.topbar .navlinks a[aria-current=page]{color:#fff!important}
+@media(max-width:900px){.topbar .nav{position:relative!important;flex-wrap:wrap!important;min-height:76px!important}.topbar .menu-toggle{display:grid!important;place-items:center!important;margin-left:auto!important;min-width:44px;min-height:44px;cursor:pointer}.topbar .navlinks{display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;z-index:1001!important;flex-direction:column!important;align-items:stretch!important;padding:12px 16px!important;background:#0a1124!important;border:1px solid rgba(212,175,55,.3)!important;border-radius:0 0 12px 12px!important;box-shadow:0 18px 35px #0005!important}.topbar .navlinks.open{display:flex!important}.topbar .navlinks a{display:block!important;padding:12px!important;border-bottom:1px solid #ffffff16!important}}
+@media(min-width:901px){.topbar .menu-toggle{display:none!important}.topbar .navlinks{display:flex!important}}
