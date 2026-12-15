@@ -129,3 +129,13 @@ html.sl-motion-enabled .sl-reveal.is-visible{opacity:1;transform:translateY(0)}
 @keyframes sl-button-sheen{0%,65%{left:-45%}85%,100%{left:130%}}
 @media(max-width:650px){.home-hero{padding-top:50px!important;padding-bottom:42px!important;min-height:0!important}.home-hero h1{font-size:clamp(34px,9vw,48px)!important}.section-heading{align-items:flex-start;flex-direction:column}.hero-stats{max-width:100%}}
 @media(prefers-reduced-motion:reduce){.home-hero:after,.hero-actions .button-primary:after,.home-hero h1 em:after{animation:none!important}.sl-reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Homepage headline: deliberate entrance, no generic 'practical tools' copy */
+.sl-animated-headline{overflow:visible}
+.sl-animated-headline>span{display:inline-block;opacity:0;transform:translateY(22px);animation:sl-headline-in .8s .18s cubic-bezier(.2,.8,.2,1) forwards}
+.sl-animated-headline .sl-word-reveal{display:inline-block;opacity:0;clip-path:inset(0 100% 0 0);animation:sl-word-wipe .95s .55s cubic-bezier(.22,1,.36,1) forwards;background:linear-gradient(95deg,#60a5fa 0%,#3b82f6 48%,#d8bd78 100%);background-clip:text;-webkit-background-clip:text;color:transparent!important}
+.sl-animated-headline .sl-word-reveal:after{content:"";display:block;width:100%;height:2px;margin-top:5px;background:linear-gradient(90deg,#3b82f6,#d4af37);transform:scaleX(0);transform-origin:left;animation:sl-headline-line .65s 1.15s ease forwards}
+@keyframes sl-headline-in{to{opacity:1;transform:translateY(0)}}
+@keyframes sl-word-wipe{0%{opacity:1;clip-path:inset(0 100% 0 0)}100%{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes sl-headline-line{to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.sl-animated-headline>span,.sl-animated-headline .sl-word-reveal{opacity:1;transform:none;clip-path:none;animation:none}.sl-animated-headline .sl-word-reveal:after{animation:none;transform:none}}
