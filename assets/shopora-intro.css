@@ -1,0 +1,15 @@
+/* Shopora Labs opening screen — deep navy / electric blue / champagne */
+#shopora-intro{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#123a67 0%,#091d38 48%,#050e1d 100%);color:#f7f9ff;opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}
+#shopora-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+#shopora-intro .intro-inner{display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px}
+#shopora-intro .intro-mark{position:relative;display:grid;place-items:center;width:92px;height:92px;border:1px solid rgba(129,190,255,.62);border-radius:27px;background:linear-gradient(145deg,rgba(37,112,195,.35),rgba(8,25,50,.72));box-shadow:0 0 0 9px rgba(56,145,235,.07),0 18px 65px rgba(0,0,0,.35);font:800 48px/1 Inter,Arial,sans-serif;color:#fff;letter-spacing:-4px;animation:shopora-mark-in .8s cubic-bezier(.2,.8,.2,1) both}
+#shopora-intro .intro-mark:after{content:"";position:absolute;inset:-7px;border:1px solid rgba(214,169,77,.45);border-radius:32px;transform:rotate(45deg);animation:shopora-ring 3s linear infinite}
+#shopora-intro .intro-name{margin:25px 0 0;font:800 clamp(24px,4vw,32px)/1.1 Inter,Arial,sans-serif;letter-spacing:3px;color:#fff}
+#shopora-intro .intro-name span{color:#70baff}
+#shopora-intro .intro-tagline{margin:10px 0 27px;font:500 11px/1.5 Inter,Arial,sans-serif;letter-spacing:3.3px;text-transform:uppercase;color:#b9cce3}
+#shopora-intro .intro-track{width:150px;height:2px;overflow:hidden;background:rgba(190,213,240,.2);border-radius:4px}
+#shopora-intro .intro-track span{display:block;width:45%;height:100%;border-radius:4px;background:linear-gradient(90deg,#62b7ff,#e1bc73);animation:shopora-progress 1.35s ease-in-out infinite}
+@keyframes shopora-mark-in{from{opacity:0;transform:translateY(16px) scale(.88)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes shopora-ring{to{transform:rotate(405deg)}}
+@keyframes shopora-progress{0%{transform:translateX(-110%)}100%{transform:translateX(340%)}}
+@media(prefers-reduced-motion:reduce){#shopora-intro *,#shopora-intro *:before{animation:none!important;transition:none!important}}
