@@ -139,3 +139,50 @@ html.sl-motion-enabled .sl-reveal.is-visible{opacity:1;transform:translateY(0)}
 @keyframes sl-word-wipe{0%{opacity:1;clip-path:inset(0 100% 0 0)}100%{opacity:1;clip-path:inset(0 0 0 0)}}
 @keyframes sl-headline-line{to{transform:scaleX(1)}}
 @media(prefers-reduced-motion:reduce){.sl-animated-headline>span,.sl-animated-headline .sl-word-reveal{opacity:1;transform:none;clip-path:none;animation:none}.sl-animated-headline .sl-word-reveal:after{animation:none;transform:none}}
+
+/* === SHOPORA HERO: cinematic ambient motion and typographic entrance === */
+.home-hero{min-height:610px!important;display:grid!important;place-items:center!important;padding-top:90px!important;padding-bottom:84px!important;isolation:isolate!important;background:radial-gradient(ellipse at 50% 72%,rgba(29,78,216,.22),transparent 45%),linear-gradient(180deg,#0a1124 0%,#071126 55%,#050b19 100%)!important}
+.home-hero:before{z-index:-2!important;inset:0!important;opacity:.6;background-image:linear-gradient(rgba(125,166,232,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(125,166,232,.075) 1px,transparent 1px)!important;background-size:68px 68px!important;mask-image:radial-gradient(ellipse at 50% 45%,#000 8%,transparent 78%)!important;animation:sl-grid-drift 26s linear infinite}
+.home-hero:after{content:"";position:absolute;z-index:-1;inset:-35% -15%;pointer-events:none;background:radial-gradient(ellipse at 48% 48%,rgba(37,99,235,.18),transparent 28%),radial-gradient(ellipse at 70% 58%,rgba(96,165,250,.12),transparent 30%),radial-gradient(ellipse at 30% 52%,rgba(212,175,55,.075),transparent 25%);filter:blur(18px);animation:sl-ambient-breathe 12s ease-in-out infinite alternate}
+.home-hero .hero-ambient{position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none}
+.home-hero .ambient-orbit{position:absolute;left:50%;top:52%;width:min(76vw,980px);height:min(30vw,390px);border:1px solid rgba(96,165,250,.15);border-radius:50%;transform:translate(-50%,-50%) rotate(-17deg);box-shadow:0 0 55px rgba(37,99,235,.045),inset 0 0 50px rgba(37,99,235,.035)}
+.home-hero .orbit-one{animation:sl-orbit-drift 34s linear infinite}
+.home-hero .orbit-two{width:min(62vw,790px);height:min(44vw,540px);border-color:rgba(212,175,55,.11);transform:translate(-50%,-50%) rotate(28deg);animation:sl-orbit-reverse 46s linear infinite}
+.home-hero .ambient-orbit:after{content:"";position:absolute;left:16%;top:12%;width:7px;height:7px;border-radius:50%;background:#8bc5ff;box-shadow:0 0 12px 4px rgba(96,165,250,.5),0 0 36px 8px rgba(59,130,246,.25)}
+.home-hero .orbit-two:after{left:auto;right:13%;top:75%;width:5px;height:5px;background:#e5ca7b;box-shadow:0 0 12px 4px rgba(212,175,55,.45)}
+.home-hero .ambient-glow{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(70px);opacity:.2}
+.home-hero .glow-one{left:3%;bottom:2%;background:#1d4ed8;animation:sl-glow-float 13s ease-in-out infinite alternate}
+.home-hero .glow-two{right:4%;top:3%;background:#2563eb;opacity:.13;animation:sl-glow-float 16s ease-in-out infinite alternate-reverse}
+.home-hero .ambient-particles{position:absolute;inset:0;opacity:.42;background-image:radial-gradient(2px 2px at 12% 28%,#9ccaff 98%,transparent),radial-gradient(1.5px 1.5px at 82% 22%,#e7d08b 98%,transparent),radial-gradient(2px 2px at 72% 78%,#8bbcff 98%,transparent),radial-gradient(1px 1px at 24% 76%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 91% 55%,#8bbcff 98%,transparent),radial-gradient(1px 1px at 42% 16%,#fff 98%,transparent);background-size:420px 320px;animation:sl-particle-drift 32s linear infinite}
+.home-hero .hero-copy{z-index:2;max-width:980px!important}
+.home-hero .hero-kicker{position:relative;overflow:hidden;padding:9px 17px!important;color:#e7ca78!important;background:rgba(212,175,55,.075)!important;border-color:rgba(212,175,55,.32)!important;box-shadow:0 0 32px rgba(212,175,55,.07);opacity:0;transform:translateY(14px);animation:sl-fade-up .7s .12s cubic-bezier(.2,.8,.2,1) forwards}
+.home-hero .hero-kicker:after{content:"";position:absolute;inset:-80% auto -80% -40%;width:28%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:sl-kicker-shine 5s 1.5s ease-in-out infinite}
+.home-hero h1{margin:28px auto 20px!important;font-size:clamp(42px,6.3vw,78px)!important;line-height:1.08!important;letter-spacing:-.055em!important}
+.home-hero h1 .headline-line{display:inline-block;opacity:0;transform:translateY(34px);filter:blur(8px);animation:sl-heading-rise .95s cubic-bezier(.16,1,.3,1) forwards}
+.home-hero h1 .headline-line-one{animation-delay:.34s}
+.home-hero h1 .headline-line-two{animation-delay:.68s}
+.home-hero h1 em{font-style:normal!important;text-decoration:none!important;background:linear-gradient(100deg,#60a5fa 0%,#3b82f6 42%,#9bc7ff 72%,#e1c47b 100%)!important;background-size:220% 100%!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;animation:sl-heading-rise .95s .68s cubic-bezier(.16,1,.3,1) forwards,sl-gradient-flow 8s 1.7s ease-in-out infinite!important}
+.home-hero h1 em:after{content:"";display:block;height:2px;width:0;margin:10px auto 0;background:linear-gradient(90deg,transparent,#60a5fa 25%,#d4af37 75%,transparent);box-shadow:0 0 14px rgba(96,165,250,.35);animation:sl-line-draw .85s 1.35s ease forwards}
+.home-hero .hero-copy>p{max-width:720px!important;font-size:clamp(15px,1.45vw,18px)!important;line-height:1.75!important;opacity:0;transform:translateY(18px);animation:sl-fade-up .8s 1.02s ease forwards}
+.home-hero .hero-actions{opacity:0;transform:translateY(16px);animation:sl-fade-up .8s 1.22s ease forwards}
+.home-hero .hero-actions a{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease!important}
+.home-hero .hero-actions .button-primary{box-shadow:0 10px 32px rgba(29,78,216,.28),0 0 0 1px rgba(96,165,250,.16)!important}
+.home-hero .hero-actions .button-primary:after{content:"";position:absolute;inset:-40% auto -40% -55%;width:32%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);animation:sl-hero-button-shine 5s 2s ease-in-out infinite}
+.home-hero .hero-actions a:hover{transform:translateY(-4px)!important;box-shadow:0 15px 38px rgba(29,78,216,.3)!important}
+.home-hero .hero-note{opacity:0;animation:sl-fade-up .8s 1.48s ease forwards;color:#aebdd3!important}
+.home-hero .hero-note>span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#60a5fa;box-shadow:0 0 0 0 rgba(96,165,250,.55);animation:sl-dot-pulse 2.4s infinite}
+@keyframes sl-fade-up{to{opacity:1;transform:translateY(0)}}
+@keyframes sl-heading-rise{to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes sl-line-draw{to{width:74%}}
+@keyframes sl-gradient-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes sl-ambient-breathe{from{transform:translate3d(-2%,1%,0) scale(.94)}to{transform:translate3d(2%,-1%,0) scale(1.08)}}
+@keyframes sl-grid-drift{to{background-position:68px 68px,68px 68px}}
+@keyframes sl-orbit-drift{to{transform:translate(-50%,-50%) rotate(343deg)}}
+@keyframes sl-orbit-reverse{to{transform:translate(-50%,-50%) rotate(-332deg)}}
+@keyframes sl-glow-float{from{transform:translate3d(-18px,12px,0) scale(.9)}to{transform:translate3d(28px,-22px,0) scale(1.12)}}
+@keyframes sl-particle-drift{to{background-position:420px -320px}}
+@keyframes sl-kicker-shine{0%,65%{left:-40%}88%,100%{left:130%}}
+@keyframes sl-hero-button-shine{0%,65%{left:-55%}88%,100%{left:130%}}
+@keyframes sl-dot-pulse{0%,100%{box-shadow:0 0 0 0 rgba(96,165,250,.5)}50%{box-shadow:0 0 0 7px rgba(96,165,250,0)}}
+@media(max-width:700px){.home-hero{min-height:520px!important;padding:70px 18px 64px!important}.home-hero .ambient-orbit{width:110vw;height:58vw}.home-hero .orbit-two{width:92vw;height:80vw}.home-hero h1{font-size:clamp(38px,10vw,58px)!important}.home-hero .hero-copy>p{font-size:14px!important}}
+@media(prefers-reduced-motion:reduce){.home-hero:before,.home-hero:after,.home-hero .ambient-orbit,.home-hero .ambient-glow,.home-hero .ambient-particles,.home-hero .hero-kicker,.home-hero .hero-kicker:after,.home-hero h1 .headline-line,.home-hero h1 em,.home-hero h1 em:after,.home-hero .hero-copy>p,.home-hero .hero-actions,.home-hero .hero-note,.home-hero .hero-note>span,.home-hero .hero-actions .button-primary:after{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}.home-hero h1 em{background-position:0 50%!important}}
