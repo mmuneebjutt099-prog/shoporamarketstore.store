@@ -287,3 +287,26 @@ html.sl-motion-enabled .sl-reveal.is-visible{opacity:1;transform:translateY(0)}
 .topbar .navlinks a[aria-current=page]{color:#fff!important}
 @media(max-width:900px){.topbar .nav{position:relative!important;flex-wrap:wrap!important;min-height:76px!important}.topbar .menu-toggle{display:grid!important;place-items:center!important;margin-left:auto!important;min-width:44px;min-height:44px;cursor:pointer}.topbar .navlinks{display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;z-index:1001!important;flex-direction:column!important;align-items:stretch!important;padding:12px 16px!important;background:#0a1124!important;border:1px solid rgba(212,175,55,.3)!important;border-radius:0 0 12px 12px!important;box-shadow:0 18px 35px #0005!important}.topbar .navlinks.open{display:flex!important}.topbar .navlinks a{display:block!important;padding:12px!important;border-bottom:1px solid #ffffff16!important}}
 @media(min-width:901px){.topbar .menu-toggle{display:none!important}.topbar .navlinks{display:flex!important}}
+
+/* Fix clipped or incomplete headings on the Free Tools directory and tool detail pages */
+body:has(.tool-shell) .page-hero,
+body:has(.tool-directory-grid) .page-hero{height:auto!important;min-height:0!important;overflow:visible!important}
+body:has(.tool-shell) .page-hero .container,
+body:has(.tool-directory-grid) .page-hero .container{width:min(1200px,calc(100% - 48px))!important;max-width:1200px!important}
+body:has(.tool-shell) .page-hero h1,
+body:has(.tool-directory-grid) .page-hero h1{
+ display:block!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;
+ white-space:normal!important;overflow:visible!important;text-overflow:clip!important;
+ overflow-wrap:break-word!important;word-break:normal!important;line-height:1.2!important;
+ padding:0!important;margin:12px 0 14px!important;font-size:clamp(30px,4.2vw,46px)!important;
+}
+body:has(.tool-shell) .page-hero p,
+body:has(.tool-directory-grid) .page-hero p{max-width:780px!important;white-space:normal!important;overflow:visible!important}
+body:has(.tool-shell) .tool-shell>h2{height:auto!important;white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere!important;line-height:1.25!important}
+@media(max-width:600px){
+ body:has(.tool-shell) .page-hero .container,
+ body:has(.tool-directory-grid) .page-hero .container{width:calc(100% - 30px)!important}
+ body:has(.tool-shell) .page-hero h1,
+ body:has(.tool-directory-grid) .page-hero h1{font-size:clamp(27px,8vw,36px)!important;line-height:1.18!important;letter-spacing:-.035em!important}
+ body:has(.tool-shell) .page-hero{padding:38px 0 30px!important}
+}
