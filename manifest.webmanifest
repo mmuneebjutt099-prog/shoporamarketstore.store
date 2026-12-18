@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Shopora Labs",
+  "short_name": "Shopora",
+  "description": "Technology, apps, online earning guides and useful digital tools.",
+  "lang": "en",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1124",
+  "theme_color": "#0a1124",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {"src": "/assets/shopora-app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "/assets/shopora-app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable"}
+  ]
+}
