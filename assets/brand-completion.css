@@ -15,3 +15,51 @@
 .article-page{background:#fff!important;color:#202820!important;padding:clamp(20px,4vw,42px)!important;border:1px solid #e7e9e5;border-radius:18px;box-shadow:0 18px 48px rgba(0,0,0,.16)}
 .article-page .crumb{color:#59645d!important}.article-page .crumb a{color:#087b5a!important}.article-page h1{color:#17221c!important}.article-page .article-lede{color:#4b574f!important}.article-page .meta{color:#68736b!important;border-color:#e2e7e2!important}.article-page .article-body{color:#202820!important}.article-page .article-body h2,.article-page .article-body h3{color:#17221c!important}.article-page .article-body p,.article-page .article-body li,.article-page .article-body strong,.article-page .article-body em{color:#202820!important}.article-page .article-body a{color:#087b5a!important}.article-page .article-body code{color:#17221c!important;background:#f0f4f1;padding:2px 5px;border-radius:4px}
 @media(max-width:560px){.article-page{padding:18px!important}}
+
+
+/* Final article readability pass: every non-heading article word uses dark ink. */
+.article-page .article-lede,
+.article-page .meta,
+.article-page .meta *,
+.article-page .crumb,
+.article-page .crumb a,
+.article-page .category-pill,
+.article-page .article-body,
+.article-page .article-body p,
+.article-page .article-body li,
+.article-page .article-body strong,
+.article-page .article-body em,
+.article-page .article-body small,
+.article-page .article-body figcaption,
+.article-page .article-body blockquote,
+.article-page .article-body code,
+.article-page .article-body a {
+  color: #111 !important;
+}
+.article-page .article-body h2,
+.article-page .article-body h3 {
+  color: #17221c !important;
+}
+.article-page .article-body a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.article-page .article-body figure {
+  margin: 26px 0;
+  padding: 0;
+}
+.article-page .article-body figure img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  background: #f4f6f4;
+  border: 1px solid #e1e5e1;
+  border-radius: 12px;
+}
+.article-page .article-body figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
