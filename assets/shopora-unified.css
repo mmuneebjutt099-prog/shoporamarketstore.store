@@ -310,3 +310,23 @@ body:has(.tool-shell) .tool-shell>h2{height:auto!important;white-space:normal!im
  body:has(.tool-directory-grid) .page-hero h1{font-size:clamp(27px,8vw,36px)!important;line-height:1.18!important;letter-spacing:-.035em!important}
  body:has(.tool-shell) .page-hero{padding:38px 0 30px!important}
 }
+
+/* Unified tools experience: consistent masthead, hero and launch layout */
+body:has(.tool-shell) .topbar{height:auto!important;min-height:72px!important;position:sticky!important;top:0!important;z-index:900!important;background:rgba(10,17,36,.98)!important;border-bottom:1px solid rgba(212,175,55,.42)!important;box-shadow:0 8px 28px rgba(2,6,23,.16)!important}
+body:has(.tool-shell) .topbar .nav{min-height:72px!important;height:auto!important;width:min(1200px,calc(100% - 48px))!important;margin:auto!important}
+body:has(.tool-shell) .topbar .brand{color:#fff!important;font-size:25px!important;font-weight:800!important;letter-spacing:-.8px!important}
+body:has(.tool-shell) .topbar .brand img{width:48px!important;height:48px!important;object-fit:contain}
+body:has(.tool-shell) .topbar .brand b{color:#3b82f6!important}
+body:has(.tool-shell) .topbar .navlinks a{color:#dbe5f4!important;padding:9px 8px!important}
+body:has(.tool-shell) .topbar .navlinks a[aria-current=page]{color:#fff!important;background:transparent!important}
+body:has(.tool-shell) .topbar .navlinks a[aria-current=page]:after{content:"";display:block;height:2px;background:#d4af37;margin-top:7px}
+body:has(.tool-shell) .page-hero{padding:52px 0 44px!important;background:radial-gradient(ellipse at 80% 15%,rgba(29,78,216,.22),transparent 42%),linear-gradient(180deg,#0a1124,#060b19)!important;color:#fff!important;border-bottom:1px solid rgba(212,175,55,.32)!important}
+body:has(.tool-shell) .page-hero .container{width:min(1200px,calc(100% - 48px))!important;margin:auto!important}
+body:has(.tool-shell) .page-hero .kicker{color:#d4af37!important;font-size:11px!important;letter-spacing:.14em!important;font-weight:800!important}
+body:has(.tool-shell) .page-hero h1{color:#fff!important;font-size:clamp(32px,4.2vw,48px)!important;line-height:1.12!important;letter-spacing:-.04em!important;margin:12px 0 12px!important;max-width:900px!important}
+body:has(.tool-shell) .page-hero p{color:#cbd5e1!important;font-size:16px!important;line-height:1.65!important;max-width:760px!important;margin:0!important}
+body:has(.tool-shell) .tool-shell{margin:34px auto 54px!important;padding:clamp(20px,3vw,30px)!important;border:1px solid #e2e8f0!important;border-radius:14px!important;box-shadow:0 12px 32px rgba(15,23,42,.08)!important}
+body:has(.tool-shell) .tool-shell h2{font-size:23px!important;color:#0f172a!important}
+body:has(.tool-shell) .footer{margin-top:20px!important}
+@media(max-width:900px){body:has(.tool-shell) .topbar .navlinks{display:none!important}body:has(.tool-shell) .topbar .menu-toggle{display:grid!important}body:has(.tool-shell) .topbar .navlinks.open{display:flex!important;position:absolute!important;top:72px!important;left:0!important;right:0!important;flex-direction:column!important;align-items:flex-start!important;padding:16px 24px!important;background:#0a1124!important;border-bottom:1px solid rgba(212,175,55,.3)!important;z-index:999!important}}
+@media(max-width:600px){body:has(.tool-shell) .topbar .nav{width:calc(100% - 28px)!important}body:has(.tool-shell) .page-hero{padding:38px 0 32px!important}body:has(.tool-shell) .page-hero .container{width:calc(100% - 30px)!important}body:has(.tool-shell) .page-hero h1{font-size:32px!important}body:has(.tool-shell) .tool-shell{margin:22px auto 38px!important}}
