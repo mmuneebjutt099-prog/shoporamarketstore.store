@@ -13,22 +13,25 @@
 <header class="topbar">
  <a class="brand" href="/tools/"><img src="/assets/website-studio-mark.svg" alt=""><span><b>SHOPORA</b><small>WEBSITE STUDIO</small></span></a>
  <div class="project-name"><span class="saved-dot"></span><input id="projectName" aria-label="Project name" value="My first website"><small id="saveStatus">Saved in this browser</small></div>
- <div class="top-actions"><button class="icon-btn" id="undoBtn" title="Undo">↶</button><button class="icon-btn" id="redoBtn" title="Redo">↷</button><button class="device-btn active" data-device="desktop">Desktop</button><button class="device-btn" data-device="tablet">Tablet</button><button class="device-btn" data-device="mobile">Mobile</button><button class="preview-btn" id="previewBtn">Preview</button><button class="publish-btn" id="exportBtn">Export HTML ↗</button></div>
+ <div class="top-actions"><button class="icon-btn" id="undoBtn" title="Undo">↶</button><button class="icon-btn" id="redoBtn" title="Redo">↷</button><button class="device-btn active" data-device="desktop">Desktop</button><button class="device-btn" data-device="tablet">Tablet</button><button class="device-btn" data-device="mobile">Mobile</button><button class="preview-btn" id="previewBtn">Preview website</button><button class="publish-btn" id="exportBtn">Download website ↓</button></div>
 </header>
-<main class="workspace">
+<section class="welcome-strip"><div><span class="welcome-kicker">YOUR WEBSITE, YOUR WAY</span><h1>Build your website in 3 simple steps</h1><p>Choose something to add, click the page to edit it, then download your website.</p></div><div class="steps"><span class="step active"><b>1</b> Add</span><span class="step"><b>2</b> Edit</span><span class="step"><b>3</b> Download</span></div></section><main class="workspace">
 <aside class="left-panel">
- <div class="panel-heading"><span>BUILD</span><span class="muted">ELEMENTS</span></div>
+ <div class="panel-intro"><span class="step-number">1</span><div><h2>Add to your page</h2><p>Click any item to add it to your website.</p></div></div>
  <div class="element-grid">
-  <button class="element" data-add="heading"><i>H</i><span>Heading</span></button><button class="element" data-add="text"><i>¶</i><span>Text</span></button>
-  <button class="element" data-add="button"><i>↗</i><span>Button</span></button><button class="element" data-add="image"><i>▧</i><span>Image</span></button>
-  <button class="element" data-add="section"><i>▤</i><span>Section</span></button><button class="element" data-add="card"><i>▣</i><span>Card</span></button>
+  <button class="element" data-add="heading"><i>H</i><span><b>Heading</b><small>Big title or headline</small></span></button>
+  <button class="element" data-add="text"><i>¶</i><span><b>Text</b><small>Paragraph or details</small></span></button>
+  <button class="element" data-add="image"><i>▧</i><span><b>Image area</b><small>Picture placeholder</small></span></button>
+  <button class="element" data-add="button"><i>↗</i><span><b>Button</b><small>Link visitors can click</small></span></button>
+  <button class="element" data-add="card"><i>▣</i><span><b>Info card</b><small>Highlight a service</small></span></button>
+  <button class="element" data-add="section"><i>＋</i><span><b>New section</b><small>Start a new part</small></span></button>
  </div>
- <div class="panel-heading layers-title"><span>PAGE LAYERS</span><button id="addSectionBtn" class="tiny-add">＋</button></div>
+ <div class="layers-title"><div><h3>Your page parts</h3><p>Choose a part to change it.</p></div><button id="addSectionBtn" class="tiny-add">＋</button></div>
  <div id="layersList" class="layers-list"></div>
- <div class="left-note"><span class="status-pip"></span> Local draft · stored on this device</div>
+ <div class="left-note"><span class="status-pip"></span><span><b>Your work is saved</b><small>Only in this browser on this device.</small></span></div>
 </aside>
 <section class="canvas-area">
- <div class="canvas-toolbar"><span><b>PAGE</b> / HOME</span><span id="canvasSize">1440 × 900</span><span class="canvas-hint">Select an element to edit · Drag elements to reorder</span></div>
+ <div class="canvas-toolbar"><span><b>PAGE</b> / HOME</span><span id="canvasSize">1440 × 900</span><span class="canvas-hint">Click any section below to edit it</span></div>
  <div class="canvas-scroll"><div class="site-canvas desktop" id="siteCanvas">
   <nav class="site-nav"><div class="site-logo">NORTH<span> / STUDIO</span></div><div class="site-nav-links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
   <section class="hero-block" data-node="hero"><div class="hero-copy"><span class="eyebrow">INDEPENDENT CREATIVE STUDIO</span><h1>Make room for<br><em>great ideas.</em></h1><p>A considered digital presence for modern brands, thoughtful people and ambitious ideas.</p><a class="hero-cta" href="#work">Explore our work <span>↗</span></a></div><div class="hero-art"><div class="art-orbit"></div><div class="art-card"><span>FORM / FUNCTION</span><b>Less, but<br>better.</b><small>EST. 2026</small></div></div></section>
@@ -39,20 +42,20 @@
  <div class="canvas-footer"><span><i class="status-pip"></i> All changes saved locally</span><span>Shopora Studio · Editor preview</span></div>
 </section>
 <aside class="right-panel">
- <div class="inspector-tabs"><button class="tab active" data-tab="design">Design</button><button class="tab" data-tab="settings">Settings</button></div>
+ <div class="inspector-tabs"><button class="tab active" data-tab="design">Edit content</button><button class="tab" data-tab="settings">Page info</button></div>
  <div id="designPanel" class="inspector-content">
-  <div class="selection-label">SELECTED ELEMENT</div><h3 id="selectedName">Hero section</h3>
-  <label class="field-label" for="elementText">Content</label><textarea id="elementText" rows="3" placeholder="Select a text element to edit"></textarea>
-  <div class="field-row"><label class="field-label" for="fontSize">Font size</label><output id="fontSizeValue">48px</output></div><input id="fontSize" type="range" min="12" max="88" value="48">
-  <label class="field-label" for="textColor">Text color</label><div class="color-row"><input id="textColor" type="color" value="#17432e"><span>Typography color</span></div>
-  <label class="field-label" for="backgroundColor">Background</label><div class="color-row"><input id="backgroundColor" type="color" value="#eaf2eb"><span>Section background</span></div>
-  <label class="field-label" for="paddingControl">Section spacing</label><input id="paddingControl" type="range" min="16" max="140" value="72">
-  <div class="inspector-divider"></div><div class="selection-label">QUICK ACTIONS</div>
-  <button class="wide-action" id="duplicateBtn">Duplicate selected element <span>⌘ D</span></button><button class="wide-action danger" id="deleteBtn">Delete selected element <span>⌫</span></button>
-  <div class="inspector-help">Changes update the canvas instantly. Export creates a standalone HTML file you can download and host yourself.</div>
+  <div class="panel-intro"><span class="step-number">2</span><div><h2>Edit your selection</h2><p>Click a section in the preview to start editing.</p></div></div>
+  <div class="selected-card"><span class="selection-label">YOU SELECTED</span><h3 id="selectedName">Hero section</h3></div>
+  <label class="field-label" for="elementText">Words on this section</label><textarea id="elementText" rows="4" placeholder="Click a text section in the preview first"></textarea>
+  <div class="field-row"><label class="field-label" for="fontSize">Text size</label><output id="fontSizeValue">48px</output></div><input id="fontSize" type="range" min="12" max="88" value="48">
+  <label class="field-label" for="textColor">Text colour</label><div class="color-row"><input id="textColor" type="color" value="#17432e"><span>Choose text colour</span></div>
+  <label class="field-label" for="backgroundColor">Section background</label><div class="color-row"><input id="backgroundColor" type="color" value="#eaf2eb"><span>Choose background colour</span></div>
+  <label class="field-label" for="paddingControl">Space around content</label><input id="paddingControl" type="range" min="16" max="140" value="72">
+  <div class="inspector-divider"></div><button class="wide-action" id="duplicateBtn">＋ Make a copy of this section</button><button class="wide-action danger" id="deleteBtn">Remove this section</button>
+  <p class="inspector-help">Your changes appear on the page immediately. Try changing the headline first.</p>
  </div>
- <div id="settingsPanel" class="inspector-content hidden"><div class="selection-label">PAGE SETTINGS</div><h3>Project settings</h3><label class="field-label" for="pageTitle">Page title</label><input id="pageTitle" value="North Studio — Creative Direction"><label class="field-label" for="pageDescription">Meta description</label><textarea id="pageDescription" rows="3">A considered digital presence for modern brands and ambitious ideas.</textarea><div class="inspector-divider"></div><p class="inspector-help">This first editor build saves projects in this browser. Account sync, cloud storage and live publishing need a connected backend and are not enabled yet.</p></div>
-</aside>
+ <div id="settingsPanel" class="inspector-content hidden"><div class="selection-label">PAGE INFORMATION</div><h3>Website information</h3><label class="field-label" for="pageTitle">Website title</label><input id="pageTitle" value="North Studio — Creative Direction"><label class="field-label" for="pageDescription">Short description</label><textarea id="pageDescription" rows="4">A considered digital presence for modern brands and ambitious ideas.</textarea><div class="inspector-divider"></div><p class="inspector-help">Your project is saved in this browser. Online accounts and one-click publishing are not available yet.</p></div>
+</aside></aside>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
