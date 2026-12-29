@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Studio — Shopora Labs</title>
+<meta name="description" content="Design and prototype a responsive website with Shopora Website Studio.">
+<meta name="theme-color" content="#0b1712">
+<link rel="icon" href="/assets/website-studio-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tools/website-studio/studio.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+ <a class="brand" href="/tools/"><img src="/assets/website-studio-mark.svg" alt=""><span><b>SHOPORA</b><small>WEBSITE STUDIO</small></span></a>
+ <div class="project-name"><span class="saved-dot"></span><input id="projectName" aria-label="Project name" value="My first website"><small id="saveStatus">Saved in this browser</small></div>
+ <div class="top-actions"><button class="icon-btn" id="undoBtn" title="Undo">↶</button><button class="icon-btn" id="redoBtn" title="Redo">↷</button><button class="device-btn active" data-device="desktop">Desktop</button><button class="device-btn" data-device="tablet">Tablet</button><button class="device-btn" data-device="mobile">Mobile</button><button class="preview-btn" id="previewBtn">Preview</button><button class="publish-btn" id="exportBtn">Export HTML ↗</button></div>
+</header>
+<main class="workspace">
+<aside class="left-panel">
+ <div class="panel-heading"><span>BUILD</span><span class="muted">ELEMENTS</span></div>
+ <div class="element-grid">
+  <button class="element" data-add="heading"><i>H</i><span>Heading</span></button><button class="element" data-add="text"><i>¶</i><span>Text</span></button>
+  <button class="element" data-add="button"><i>↗</i><span>Button</span></button><button class="element" data-add="image"><i>▧</i><span>Image</span></button>
+  <button class="element" data-add="section"><i>▤</i><span>Section</span></button><button class="element" data-add="card"><i>▣</i><span>Card</span></button>
+ </div>
+ <div class="panel-heading layers-title"><span>PAGE LAYERS</span><button id="addSectionBtn" class="tiny-add">＋</button></div>
+ <div id="layersList" class="layers-list"></div>
+ <div class="left-note"><span class="status-pip"></span> Local draft · stored on this device</div>
+</aside>
+<section class="canvas-area">
+ <div class="canvas-toolbar"><span><b>PAGE</b> / HOME</span><span id="canvasSize">1440 × 900</span><span class="canvas-hint">Select an element to edit · Drag elements to reorder</span></div>
+ <div class="canvas-scroll"><div class="site-canvas desktop" id="siteCanvas">
+  <nav class="site-nav"><div class="site-logo">NORTH<span> / STUDIO</span></div><div class="site-nav-links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+  <section class="hero-block" data-node="hero"><div class="hero-copy"><span class="eyebrow">INDEPENDENT CREATIVE STUDIO</span><h1>Make room for<br><em>great ideas.</em></h1><p>A considered digital presence for modern brands, thoughtful people and ambitious ideas.</p><a class="hero-cta" href="#work">Explore our work <span>↗</span></a></div><div class="hero-art"><div class="art-orbit"></div><div class="art-card"><span>FORM / FUNCTION</span><b>Less, but<br>better.</b><small>EST. 2026</small></div></div></section>
+  <section class="work-block" id="work" data-node="work"><div><span class="eyebrow">SELECTED WORK</span><h2>Ideas made<br><em>visible.</em></h2></div><div class="work-description"><p>We bring clarity to complex ideas through considered design, purposeful technology and a little curiosity.</p><a href="#contact">Discover the studio ↗</a></div></section>
+  <section class="feature-row" data-node="features"><article><span>01 / STRATEGY</span><h3>Think clearly.</h3><p>Find the signal, define the direction and build with intention.</p></article><article><span>02 / DESIGN</span><h3>Make it matter.</h3><p>Distinctive visual systems built around people and purpose.</p></article><article><span>03 / DIGITAL</span><h3>Bring it to life.</h3><p>Fast, accessible experiences that work beautifully everywhere.</p></article></section>
+  <footer class="site-footer" id="contact" data-node="footer"><b>NORTH / STUDIO</b><span>Independent by nature. Thoughtful by design.</span><a href="mailto:hello@example.com">Say hello ↗</a></footer>
+ </div></div>
+ <div class="canvas-footer"><span><i class="status-pip"></i> All changes saved locally</span><span>Shopora Studio · Editor preview</span></div>
+</section>
+<aside class="right-panel">
+ <div class="inspector-tabs"><button class="tab active" data-tab="design">Design</button><button class="tab" data-tab="settings">Settings</button></div>
+ <div id="designPanel" class="inspector-content">
+  <div class="selection-label">SELECTED ELEMENT</div><h3 id="selectedName">Hero section</h3>
+  <label class="field-label" for="elementText">Content</label><textarea id="elementText" rows="3" placeholder="Select a text element to edit"></textarea>
+  <div class="field-row"><label class="field-label" for="fontSize">Font size</label><output id="fontSizeValue">48px</output></div><input id="fontSize" type="range" min="12" max="88" value="48">
+  <label class="field-label" for="textColor">Text color</label><div class="color-row"><input id="textColor" type="color" value="#17432e"><span>Typography color</span></div>
+  <label class="field-label" for="backgroundColor">Background</label><div class="color-row"><input id="backgroundColor" type="color" value="#eaf2eb"><span>Section background</span></div>
+  <label class="field-label" for="paddingControl">Section spacing</label><input id="paddingControl" type="range" min="16" max="140" value="72">
+  <div class="inspector-divider"></div><div class="selection-label">QUICK ACTIONS</div>
+  <button class="wide-action" id="duplicateBtn">Duplicate selected element <span>⌘ D</span></button><button class="wide-action danger" id="deleteBtn">Delete selected element <span>⌫</span></button>
+  <div class="inspector-help">Changes update the canvas instantly. Export creates a standalone HTML file you can download and host yourself.</div>
+ </div>
+ <div id="settingsPanel" class="inspector-content hidden"><div class="selection-label">PAGE SETTINGS</div><h3>Project settings</h3><label class="field-label" for="pageTitle">Page title</label><input id="pageTitle" value="North Studio — Creative Direction"><label class="field-label" for="pageDescription">Meta description</label><textarea id="pageDescription" rows="3">A considered digital presence for modern brands and ambitious ideas.</textarea><div class="inspector-divider"></div><p class="inspector-help">This first editor build saves projects in this browser. Account sync, cloud storage and live publishing need a connected backend and are not enabled yet.</p></div>
+</aside>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="/tools/website-studio/studio.js"></script>
+</body></html>
